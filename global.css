@@ -1,0 +1,281 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: serif;
+}
+
+body {
+  background: white;
+}
+
+.container {
+  display: flex;
+  max-width: 1200px;
+  margin: 40px auto;
+  background: #fff;
+}
+
+/* LEFT SIDE */
+.checkout {
+  flex: 2;
+  padding: 20px;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 48px;
+  font-weight: 700;
+  color: #3E3E3E;
+  line-height: 1.3;
+  text-transform: uppercase;
+  padding-bottom: 50px;
+}
+
+.logo span {
+  color: #8b4513;
+  font-weight: 500;
+}
+
+h2 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+  font-size: 68px;
+  line-height: 130%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  color: #3E3E3E;
+}
+
+.steps {
+  display: flex;
+  align-items: center;
+  margin: 30px 0;
+}
+
+.step {
+  text-align: start;
+  font-size: 16px;
+  color: #aaa;
+}
+
+.step p {
+  margin-top: 8px;
+  font-family: 'Lato', sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 135%;
+  letter-spacing: 0%;
+  color: #b4b4b4;
+}
+
+.step .info {
+  color: #7a3e1d;
+  font-weight: 500;
+  font-family: 'Lato', sans-serif;
+  font-size: 16px;
+  line-height: 135%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+}
+
+.circle {
+  width: 30px;
+  height: 30px;
+  border: 1px solid #ccc;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  background: white;
+}
+
+.line {
+  width: 80px;
+  height: 1px;
+  background: #ccc;
+  margin: 0 10px;
+}
+
+/* ACTIVE STEP */
+.step.active {
+  color: #000;
+}
+
+.step.active .circle {
+  background: #EDE5E1;
+  color: #7a3e1d;
+  border: none;
+}
+
+/* DONE STEP */
+.step.done .circle {
+  background: #EDE5E1;
+  color: #7a3e1d;
+  border: none;
+}
+
+.steps span {
+  color: #999;
+}
+
+h3 {
+  padding: 30px 0;
+  font-family: 'Lato', sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 135%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  color: #3E3E3E;
+}
+
+form label {
+  display: block;
+  margin-top: 15px;
+  font-family: 'Lato', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 135%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+}
+
+form input,
+form select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  border: 1px solid #3E3E3E;
+}
+
+.phone-group {
+  display: flex;
+  gap: 10px;
+}
+
+.phone-group select {
+  width: 15%;
+}
+
+.address {
+  height: 80px;
+}
+
+.zip {
+  width: 50%;
+  margin-left: 178px;
+}
+
+.state {
+  width: 150%;
+}
+
+.row {
+  display: flex;
+  gap: 20px;
+}
+
+.row > div {
+  flex: 1;
+}
+
+button {
+  margin-top: 30px;
+  padding: 12px;
+  width: 25%;
+  background: #7a3e1d;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-family: 'Lato', sans-serif;
+  font-weight: 400;
+  font-size: 10px;
+  line-height: 100%;
+  letter-spacing: 10%;
+  text-align: center;
+  text-transform: uppercase;
+  margin-left: 550px;
+}
+
+/* RIGHT SIDE */
+.summary {
+  flex: 1;
+  background: white;
+  padding: 30px;
+}
+
+.summary h3 {
+  margin-bottom: 20px;
+}
+
+.promo {
+  background: #eee;
+  padding: 10px;
+  font-size: 12px;
+  margin-bottom: 20px;
+  font-family: 'Lato', sans-serif;
+  line-height: 135%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+}
+
+.item {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.item img {
+  width: 112px;
+  height: 149px;
+  margin-top: 20px 0;
+}
+
+.item-info p,
+.item-info span {
+  font-family: 'Lato', sans-serif;
+  padding: 10px 10px;
+}
+
+.item p {
+  font-size: 14px;
+}
+
+.item span {
+  font-size: 12px;
+  color: #777;
+}
+
+.totals {
+  margin-top: 20px;
+}
+
+.totals p {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-family: 'Lato', sans-serif;
+  padding: 3px 0;
+}
+
+.discount {
+  color: red;
+  font-family: 'Lato', sans-serif;
+}
+
+.totals h4 {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  font-family: 'Lato', sans-serif;
+}
+
+.totals h4 span {
+  font-family: 'Lato', sans-serif;
+}
+
+.totals p span {
+  font-family: 'Lato', sans-serif;
+}

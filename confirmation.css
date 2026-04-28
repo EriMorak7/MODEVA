@@ -1,0 +1,52 @@
+/* checkout-step3.css — Step 3: Confirmation */
+
+.confirmation {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-top: 10px;
+}
+
+.order-label {
+  font-family: 'Lato', sans-serif;
+  font-size: 14px;
+  color: #3E3E3E;
+  margin-bottom: 6px;
+}
+
+.order-value {
+  font-family: 'Lato', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #3E3E3E;
+}
+
+.order-status {
+  border: 1px solid #e8b4b8;
+  color: #c0506a;
+  background: #fff0f3;
+  font-family: 'Lato', sans-serif;
+  font-size: 12px;
+  padding: 6px 16px;
+  border-radius: 20px;
+}
+
+.payment-label {
+  font-family: 'Lato', sans-serif;
+  font-size: 14px;
+  color: #3E3E3E;
+  margin-bottom: 10px;
+}
+
+.payment-text {
+  font-family: 'Lato', sans-serif;
+  font-size: 13px;
+  color: #888;
+  line-height: 1.7;
+}

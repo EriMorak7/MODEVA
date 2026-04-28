@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Delivery</title>
+  <link rel="stylesheet" href="delivery.css">
+  <link rel="stylesheet" href="global.css">
+</head>
+<body>
+
+<div class="container">
+  <!-- LEFT SIDE -->
+  <div class="checkout">
+   <div class="logo"><span>M</span>ODEVA</div>
+    <h2>CHECKOUT FORM</h2>
+
+ <div class="steps">
+  <div class="step done">
+    <div class="circle">1</div>
+    <p>Step 1</p>
+    <p class="info">PERSONAL INFO</p>
+  </div>
+
+  <div class="line"></div>
+
+  <div class="step active">
+    <div class="circle">2</div>
+    <p>Step 2</p>
+    <p class="info">SHIPPING DELIVERY</p>
+  </div>
+
+  <div class="line"></div>
+
+  <div class="step">
+    <div class="circle">3</div>
+    <p>Step 3</p>
+    <p>CONFIRMATION</p>
+  </div>
+</div>
+
+    <h3>SHIPPING DELIVERY</h3>
+
+    <div class="courier-list">
+
+      <label class="courier-option">
+        <input type="radio" name="courier" value="jne" checked>
+        <img class="courier-logo" src="images/jne.png" alt="JNE">
+        <div class="courier-info">
+          <p class="courier-name">JNE</p>
+          <p class="courier-price">IDR 39.000</p>
+        </div>
+      </label>
+
+      <label class="courier-option">
+        <input type="radio" name="courier" value="tiki">
+        <img class="courier-logo" src="images/tiki.png" alt="TIKI">
+        <div class="courier-info">
+          <p class="courier-name">TIKI</p>
+          <p class="courier-price">IDR 58.000</p>
+        </div>
+      </label>
+
+      <label class="courier-option">
+        <input type="radio" name="courier" value="dhl">
+        <img class="courier-logo" src="images/dhl.png" alt="DHL">
+        <div class="courier-info">
+          <p class="courier-name">DHL</p>
+          <p class="courier-price">IDR 168.000</p>
+        </div>
+      </label>
+
+    </div>
+
+    <button type="button">CONTINUE TO PAYMENT</button>
+
+  </div>
+
+  <!-- RIGHT SIDE -->
+  <div class="summary">
+    <h3>ORDER SUMMARY</h3>
+
+    <div class="promo">Hooray! You use promo code!</div>
+
+    <div class="item">
+      <img src="images/detail.png" alt="">
+      <div class="item-info">
+        <p>WHITE CASUAL T-SHIRT</p>
+        <span>1 x IDR 100.000</span>
+        <p>Please recheck the size before send to me :)</p>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="images/detail.png" alt="">
+      <div class="item-info">
+        <p>WHITE CASUAL T-SHIRT</p>
+        <span>1 x IDR 100.000</span>
+      </div>
+    </div>
+
+    <div class="totals">
+      <p>Subtotal <span>IDR 300.000</span></p>
+      <p>Voucher <span class="discount">IDR 50.000</span></p>
+      <p>Shipping <span>IDR-</span></p>
+      <h4>Total <span>IDR 250.000</span></h4>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

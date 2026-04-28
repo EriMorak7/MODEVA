@@ -1,0 +1,112 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: serif;
+}
+
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  height: 100vh;
+}
+
+.left {
+  background: url("images/login.jpg") center/cover no-repeat;
+  position: relative;
+}
+
+.overlay {
+  position: absolute;
+  top: 20px;
+  left: 30px;
+}
+
+.overlay a{
+    text-decoration: none;
+}
+
+.overlay h1 {
+  font-size: 28px;
+  color: #fff;
+}
+
+.overlay span {
+  color: #a0522d;
+}
+
+.right {
+  background: #eee;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form-box {
+  width: 70%;
+}
+
+.form-box h2 {
+  font-size: 48px;
+  margin-bottom: 30px;
+}
+
+label {
+  display: block;
+  margin: 15px 0 5px;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #999;
+  outline: none;
+}
+
+.password-box {
+  position: relative;
+}
+
+.password-box span {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+.requirements {
+  margin: 15px 0;
+  font-size: 12px;
+  color: #555;
+}
+
+.requirements li {
+  margin-bottom: 5px;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  background: #8b4513;
+  color: white;
+  font-size: 14px;
+  margin: 20px 0;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #6e3510;
+}
+
+.register {
+  font-size: 14px;
+}
+
+.register a {
+  color: #000;
+}
